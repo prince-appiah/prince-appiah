@@ -1,8 +1,10 @@
 ### Hi, I'm Prince 👋
 
-Full-stack software engineer based in Stockholm, Sweden, with **6+ years of experience**. I work end to end in **TypeScript**: NestJS and PostgreSQL on the server, React on the client. I like owning a problem from schema design through to the interface someone actually uses.
+I'm a full-stack software engineer living in Stockholm, Sweden, with **6+ years of experience** building web and mobile products in **TypeScript**. I like to own a problem end to end, from the database schema and the NestJS API to the React interface someone actually uses, and I care about code that is clear, well structured and easy for the next person to pick up.
 
-Most of my recent work has been on production monorepos: type-safe APIs, background job queues, containerised deploys, and the CI that keeps it all honest.
+I'm drawn to software that does something useful beyond the code. I've built tools to cut food waste, make the carbon footprint of software features visible, and protect people's personal data when contracts meet AI. Along the way I've shipped a nursing exam-prep platform, a peer-to-peer exchange, a marketplace app on Google Play and an npm SDK.
+
+I learn by building and by being tested. I'm learning Go with AI tutors that quiz me before I move on, and exploring machine learning. This profile collects my featured projects, the tools I use and what I'm learning next. I'm open to collaborations, open-source work and new opportunities, so feel free to get in touch.
 
 [![Website](https://img.shields.io/badge/-princeappiah.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://princeappiah.dev)
 [![LinkedIn](https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-appiah/)
@@ -10,26 +12,82 @@ Most of my recent work has been on production monorepos: type-safe APIs, backgro
 
 ---
 
-### What I'm working on
+<details open>
+<summary><b>🔭 What I'm working on</b></summary>
 
-🔭 **[Codensity](https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme)** - a developer platform that tracks the resource usage and carbon footprint of software features. It measures execution time, memory and CPU, then attributes energy (kWh) and emissions (gCO2e) back to the feature that caused them, with the arithmetic and published coefficients visible behind every figure.
+<br />
 
-[![Live app](https://img.shields.io/badge/-getcodensity.com-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme)
-[![npm](https://img.shields.io/npm/v/%40codensity%2Fnode?style=for-the-badge&logo=npm&logoColor=white&label=%40codensity%2Fnode&color=CB3837)](https://www.npmjs.com/package/@codensity/node)
-[![Source](https://img.shields.io/badge/-codensity--suite-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prince-appiah/codensity-suite)
+Currently building **[Codensity](https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme)**, a developer platform that helps teams understand the environmental footprint of the software they ship.
 
-- 📦 The Node.js SDK ships as **[`@codensity/node`](https://www.npmjs.com/package/@codensity/node)** - one `track()` call wraps any async function, with first-class Express middleware and a NestJS module, interceptor and decorator.
-- 🧱 Built as an open-source pnpm + Turborepo monorepo ([`codensity-suite`](https://github.com/prince-appiah/codensity-suite)): NestJS API, TanStack Start frontend, Drizzle/PostgreSQL, all running under Docker.
-- 🌱 Currently learning **Go** and keen to collaborate on Go projects. If you're building something in Go and want an extra pair of hands (or someone to learn alongside), reach out.
 - 👯 Open to collaborating on open-source projects and weird ideas.
 - 💬 Ask me about API design, TypeScript monorepos, or getting a product from idea to deployed.
 
+</details>
 
-#### 🐹 Learning Go with Codex and Claude as strict tutors. They provide in-depth resources and test my understanding before I write code or move forward. Follow my progress in my Go learning repository ([here](https://github.com/prince-appiah/surgegate)).
+<details open>
+<summary><b>🚀 Featured projects</b></summary>
 
----
+<br />
 
-### Tech I work with
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme"><img src="assets/projects/codensity.jpg" width="100%" alt="Codensity landing page" /></a>
+      <br />
+      <b>Codensity</b>
+      <br />
+      A developer platform that helps teams see the carbon and energy footprint of the features they ship. Currently in development.
+      <br />
+      <sub>TypeScript · NestJS · TanStack Start</sub>
+      <br />
+      <a href="https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme">Live</a> · <a href="https://www.npmjs.com/package/@codensity/node">npm</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://kontrakt-skydd.vercel.app"><img src="assets/projects/kontrakt-skydd.jpg" width="100%" alt="Kontrakt Skydd results page with highlighted contract clauses" /></a>
+      <br />
+      <b>Kontrakt Skydd</b>
+      <br />
+      Upload a contract and get the risky clauses highlighted, each with a plain-English explanation and a suggested counter-clause. Personal data is redacted before any text reaches the AI, and nothing is stored.
+      <br />
+      <sub>NestJS · TanStack Start · Claude API · Zod</sub>
+      <br />
+      <a href="https://kontrakt-skydd.vercel.app">Live</a> · <a href="https://github.com/prince-appiah/kontrakt-skydd">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://green-plate-web.vercel.app"><img src="assets/projects/green-plate.jpg" width="100%" alt="Green Plate landing page" /></a>
+      <br />
+      <b>Green Plate</b>
+      <br />
+      A food rescue app that connects restaurants and grocery stores in Ghana with people who want surplus food at a discount. Currently in development.
+      <br />
+      <sub>React Native · Expo · NestJS · MongoDB</sub>
+      <br />
+      <a href="https://green-plate-web.vercel.app">Live</a> · <a href="https://github.com/prince-appiah/green-plate-mobile">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bedrock.trade"><img src="assets/projects/bedrock.jpg" width="100%" alt="Bedrock exchange landing page" /></a>
+      <br />
+      <b>Bedrock</b>
+      <br />
+      A peer-to-peer web platform for buying and selling cryptocurrencies directly between users.
+      <br />
+      <sub>Next.js · Mantine · React Query · Tailwind CSS</sub>
+      <br />
+      <a href="https://bedrock.trade">Live</a>
+    </td>
+  </tr>
+</table>
+
+More at [princeappiah.dev](https://princeappiah.dev).
+
+</details>
+
+<details>
+<summary><b>🧰 Tech I work with</b></summary>
+
+<br />
 
 **Languages**
 
@@ -57,6 +115,11 @@ Most of my recent work has been on production monorepos: type-safe APIs, backgro
 ![Drizzle](https://img.shields.io/badge/-Drizzle_ORM-C5F74F?style=for-the-badge&logo=drizzle&logoColor=black)
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
+**AI**
+
+![Claude API](https://img.shields.io/badge/-Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Zod](https://img.shields.io/badge/-Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+
 **Observability**
 
 ![Sentry](https://img.shields.io/badge/-Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
@@ -78,9 +141,20 @@ Most of my recent work has been on production monorepos: type-safe APIs, backgro
 ![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-**Currently learning**
+</details>
+
+<details>
+<summary><b>🌱 Currently learning</b></summary>
+
+<br />
 
 ![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Machine Learning](https://img.shields.io/badge/-Machine_Learning-4B5563?style=for-the-badge)
+
+- **Go**: progress in my [learning repository](https://github.com/prince-appiah/surgegate).
+- **Machine learning**: exploring the fundamentals.
+
+</details>
 
 ---
 
