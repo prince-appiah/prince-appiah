@@ -78,6 +78,20 @@ Currently building **[Codensity](https://www.getcodensity.com/?utm_source=github
       <a href="https://bedrock.trade">Live</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tryfjord.vercel.app"><img src="assets/projects/fjord.jpg" width="100%" alt="Fjord website hero with the headline Your OrbStack containers, in the sidebar" /></a>
+      <br />
+      <b>Fjord</b>
+      <br />
+      A VS Code extension that shows OrbStack Compose projects and containers in the sidebar, with live status, start, stop and restart, logs and a shell. Open source and unofficial.
+      <br />
+      <sub>TypeScript · VS Code API · Docker · Astro</sub>
+      <br />
+      <a href="https://tryfjord.vercel.app">Live</a> · <a href="https://github.com/prince-appiah/fjord">Source</a> · <a href="https://open-vsx.org/extension/prince-appiah/fjord">Open VSX</a>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 More at [princeappiah.dev](https://princeappiah.dev).
