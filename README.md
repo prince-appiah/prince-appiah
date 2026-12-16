@@ -17,7 +17,7 @@ I learn by building and by being tested. I'm learning Go with AI tutors that qui
 
 <br />
 
-Currently building **[Codensity](https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme)**, a developer platform that helps teams understand the environmental footprint of the software they ship.
+Currently piloting **[Codensity](https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme)**, which gives teams software emissions data for their sustainability reporting. Looking for testers.
 
 - 👯 Open to collaborating on open-source projects and weird ideas.
 - 💬 Ask me about API design, TypeScript monorepos, or getting a product from idea to deployed.
@@ -36,7 +36,7 @@ Currently building **[Codensity](https://www.getcodensity.com/?utm_source=github
       <br />
       <b>Codensity</b>
       <br />
-      A developer platform that helps teams see the carbon and energy footprint of the features they ship. Currently in development.
+      Software emissions data for sustainability reporting: estimated energy and carbon for every feature in your Node.js app. In a pilot and looking for testers.
       <br />
       <sub>TypeScript · NestJS · TanStack Start</sub>
       <br />
