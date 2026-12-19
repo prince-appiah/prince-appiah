@@ -20,7 +20,7 @@ I learn by building and by being tested. I'm learning Go with AI tutors that qui
 Currently piloting **[Codensity](https://www.getcodensity.com/?utm_source=github&utm_medium=referral&utm_campaign=public_beta&utm_content=readme)**, which gives teams software emissions data for their sustainability reporting. Looking for testers.
 
 - 👯 Open to collaborating on open-source projects and weird ideas.
-- 💬 Ask me about API design, TypeScript monorepos, or getting a product from idea to deployed.
+- 💬 Ask me about API design, MCP servers and OAuth, TypeScript monorepos, or getting a product from idea to deployed.
 
 </details>
 
@@ -90,7 +90,17 @@ Currently piloting **[Codensity](https://www.getcodensity.com/?utm_source=github
       <br />
       <a href="https://tryfjord.vercel.app">Live</a> · <a href="https://github.com/prince-appiah/fjord">Source</a> · <a href="https://open-vsx.org/extension/prince-appiah/fjord">Open VSX</a>
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/prince-appiah/codensity-mcp"><img src="assets/projects/codensity.jpg" width="100%" alt="Codensity landing page" /></a>
+      <br />
+      <b>Codensity MCP</b>
+      <br />
+      An MCP server that lets coding assistants like Claude Code read a developer's Codensity projects and per-feature energy and emissions data. OAuth 2.1 sign-in with a consent page, read-only, stateless and open source.
+      <br />
+      <sub>TypeScript · MCP · OAuth 2.1 · Better Auth</sub>
+      <br />
+      <a href="https://github.com/prince-appiah/codensity-mcp">Source</a>
+    </td>
   </tr>
 </table>
 
